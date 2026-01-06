@@ -1,13 +1,8 @@
-package worksheet7;
+package week7workshop;
 
 public class main {
-	public static void main(String[] args) {
-		System.out.println("This is student management system.");
-		 student s1 = new student("John", 20);
-		    System.out.println(s1.getName());
-		    System.out.println(s1.getAge());
-			
-
-	}
-   
+    public main(String[] args) {
+        System.out.println("Welcome to the Student Management System");
+    }
 }
+
